@@ -1,0 +1,13 @@
+Part Name,Quantity,Unit Price (INR),Total Price (INR),Total Price (USD),Vendor,Product Link,Notes
+Waveshare ESP32-S3-Touch-LCD-1.28,1,2199.0,2199.0,26.18,Sharvi Electronics,https://sharvielectronics.com/product/waveshare-esp32-s3-touch-lcd-1-28/,Main MCU + 1.28-inch 240x240 capacitive touch display + QMI8658 IMU
+3.7V 500mAh LiPo Battery (KP 402530),1,249.0,249.0,2.96,Sharvi Electronics,https://sharvielectronics.com/,30x25x4.0mm cell with PCM protection
+MX1.25 2-Pin JST Connector Cable,1,15.0,15.0,0.18,Sharvi Electronics,https://sharvielectronics.com/,1.25mm pitch battery connector for onboard LiPo header
+1034 Coin Vibration Motor (3V),1,45.0,45.0,0.54,Sharvi Electronics,https://sharvielectronics.com/,10mm x 3.4mm flat haptic motor seated in backplate ring
+AO3400 N-Channel MOSFET (SOT-23),2,8.0,16.0,0.19,Sharvi Electronics,https://sharvielectronics.com/,Low-side PWM switch for coin motor (1 active + 1 spare)
+1N4148 Fast Switching Flyback Diode,2,2.0,4.0,0.05,Sharvi Electronics,https://sharvielectronics.com/,Inductive kickback protection across motor (1 active + 1 spare)
+220 Ohm 1/4W Resistor,2,1.0,2.0,0.02,Sharvi Electronics,https://sharvielectronics.com/,MOSFET gate current-limiting resistor
+10k Ohm 1/4W Resistor,2,1.0,2.0,0.02,Sharvi Electronics,https://sharvielectronics.com/,MOSFET gate pull-down resistor
+High-Temperature Kapton Polyimide Tape,1,85.0,85.0,1.01,Sharvi Electronics,https://sharvielectronics.com/,"Electrical insulation between LiPo cell, MOSFET circuit, and PCB"
+Adhesive EVA Foam Sheet (1mm),1,45.0,45.0,0.54,Sharvi Electronics,https://sharvielectronics.com/,Shock padding and snug internal battery retention
+Estimated Domestic Shipping & GST,1,242.64,242.64,2.89,Sharvi Electronics,https://sharvielectronics.com/,Shipping to Jharkhand + applicable tax
+TOTAL,,,2902.64,34.56,,,Within Hack Club Fabricate Tier 4 ($50 USD) budget
