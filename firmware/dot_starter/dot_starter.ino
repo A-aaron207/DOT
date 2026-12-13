@@ -57,17 +57,17 @@ bool checkLift() {
 void drawHUD() {
   display.fillScreen(0x0000);
   display.drawCircle(120, 120, 108, 0x07FF);
-  display.drawCircle(120, 120, 88 0x03DF);
+  display.drawCircle(120, 120, 88, 0x03DF);
 
   display.setTextColor(0x07FF);
   if (mode == 0) {
-    diplay.setTextSize(3);
+    display.setTextSize(3);
     display.setCursor(93, 108);
     display.print("DOT");
   } else {
     float vbat = (analogReadMilliVolts(BAT_ADC) * 2.0f) / 1000.0f;
     int pct = constrain(map((int)(vbat * 100), 330, 420, 0, 100), 0, 100);
-    display.setTextSize(1);
+    display.setTextSize(2);
     display.setCursor(76, 105);
     display.printf("BAT %d%%", pct);
     display.setTextSize(1);
@@ -89,19 +89,19 @@ void setup() {
 
   Wire.begin(I2C_SDA, I2C_SCL);
 
-  pinMODE(TOUCH_RST, OUTPUT);
+  pinMode(TOUCH_RST, OUTPUT);
   digitalWrite(TOUCH_RST, LOW);
   delay(10);
   digitalWrite(TOUCH_RST, HIGH);
   delay(50);
   pinMode(TOUCH_INT, INPUT_PULLUP);
 
-  Wire.beginTransmission(QMI6858_ADDR);
+  Wire.beginTransmission(QMI8658_ADDR);
   Wire.write(0x03);
   Wire.write(0x14);
   Wire.endTransmission();
 
-  Wire.begin.Transmission(QMI6858_ADDR);
+  Wire.beginTransmission(QMI8658_ADDR);
   Wire.write(0x08);
   Wire.write(0x01);
   Wire.endTransmission();
